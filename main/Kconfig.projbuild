@@ -1,0 +1,9 @@
+menu "MQTT Project Configuration"
+
+    config BROKER_URI
+        string "Broker URL"
+        default "mqtts://mqtt.eclipseprojects.io:8883"
+        help
+            URL of an MQTT broker to connect to
+
+endmenu
